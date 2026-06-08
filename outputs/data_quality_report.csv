@@ -1,0 +1,9 @@
+,dtype,missing_count,missing_%,unique_values,example_values
+survived,int64,0,0.0,2,"[0, 1]"
+pclass,int64,0,0.0,3,"[3, 1, 2]"
+sex,str,0,0.0,2,"['male', 'female']"
+age,float64,177,19.87,88,"[22.0, 38.0, 26.0]"
+sibsp,int64,0,0.0,7,"[1, 0, 3]"
+parch,int64,0,0.0,7,"[0, 1, 2]"
+fare,float64,0,0.0,248,"[7.25, 71.2833, 7.925]"
+embarked,str,2,0.22,3,"['S', 'C', 'Q']"
